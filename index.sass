@@ -1,0 +1,92 @@
+$primary: #2563eb;
+$secondary: #334155;
+$space: 16px; 
+$radius: 12px;
+
+@mixin button-base
+    display: inline-block;
+    align-self: flex-end;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+
+*
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+
+body
+    font-family: Arial, sans-serif;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    gap: $space;
+
+    header
+        background: $primary;
+        color: white;
+        padding: $space;
+
+    main
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); 
+        gap: $space;
+        padding: $space;
+        
+        .card:nth-child(3)
+            background-color: yellow;
+            box-shadow: 5px 5px 10px 6px $secondary;
+        
+        .card
+            padding: $space;
+            border: 1px solid #0f0f0fff; 
+            border-radius: $radius; 
+            transition: all 0.3s ease;
+            /* hover: transforma la tarjeta en un estado hover */
+            &:hover
+                transform: translateY(-10px);
+                box-shadow: 5px 5px 10px 6px $primary;
+            .card__body
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: $space;
+                justify-content: space-between;
+
+                .card__body__header
+                    display: flex;
+                    flex-direction: column;
+                    gap: $space;
+
+                .card__body__header__title
+                    color: $secondary; 
+                    margin-bottom: 8px;
+
+                .card__body__header__img
+                    img
+                        object-fit: cover;
+                        border-radius: $radius;
+                        width: 100%; 
+                        height: 200px;
+            
+                .card__body__header__description 
+                    color: $secondary; 
+                    margin-bottom: 12px;
+            
+            .card__body__footer
+                display: flex;
+                flex-direction: column;
+                .card__body__footer__link
+                    @include button-base;
+                    transition: all 0.3s ease;
+                    color: $secondary;
+                    border: 1px solid $primary;
+                    /* hover del link */
+                    &:hover
+                        background-color: $primary;
+                        color: white;
+                        box-shadow: 0px 0px 10px 6px $primary;
+                
+
+

@@ -1,0 +1,12 @@
+{
+  "name": "prj-sass",
+  "version": "1.0.0",
+  "description": "Proyecto desarrollo de CSS Avanzado clase 07 - Aprendizaje de SASS",
+  "license": "ISC",
+  "author": "Rosas Ortiz Gabriel",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
